@@ -1,0 +1,6 @@
+{
+  "name": "Folio PDF Studio",
+  "description": "High-precision online PDF editor for editing text, whiteout, annotations, shapes, images, forms, and links with crisp vector export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
